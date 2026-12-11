@@ -1,0 +1,8 @@
+pylint
+pytest
+python-dotenv
+pandas
+psycopg2-binary
+pytest-mock
+confluent-kafka
+regex

@@ -1,0 +1,2150 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1204.1727                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='57eaa59d3745fdd14b0f9513201044424568f2b2977301f1660e00e69b938552' _.fcp.WorkbookFingerprinting.true...creator-author-id='57eaa59d3745fdd14b0f9513201044424568f2b2977301f1660e00e69b938552' _.fcp.WorkbookFingerprinting.true...creator-license-type='creator' _.fcp.WorkbookFingerprinting.true...creator-site-id='c1934c701d49d41a1c7982e1c25af413d0e64d0617bc97bedf8c7cde65080411' _.fcp.WorkbookFingerprinting.true...license-type='creator' _.fcp.WorkbookFingerprinting.true...site-id='c1934c701d49d41a1c7982e1c25af413d0e64d0617bc97bedf8c7cde65080411' original-version='18.1' source-build='2026.3.5 (20263.26.1204.1727)' version='18.1' xml:base='http://localhost:9100' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelRelationshipPerfOptions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from='http://localhost:9100/t/sigmalabs/workbooks/c27-hector-museum-dashboard?rev=1.0' id='c27-hector-museum-dashboard' path='/t/sigmalabs/workbooks' revision='1.2' site='sigmalabs' />
+  <preferences />
+  <datasources>
+    <datasource caption='Exhibition Ratings' inline='true' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='c27-hector-museum-db.c57vkec7dkkx.eu-west-2.rds.amazonaws.com' name='postgres.1r2p9m219gyagf12w59mw1stf8ot'>
+            <connection authentication='username-password' class='postgres' dbname='museum' one-time-sql='' port='5432' server='c27-hector-museum-db.c57vkec7dkkx.eu-west-2.rds.amazonaws.com' sslmode='require' username='hectorleon' workgroup-auth-mode='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='rating' table='[public].[rating]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='rating_interaction' table='[public].[rating_interaction]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='exhibition' table='[public].[exhibition]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='department' table='[public].[department]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='floor' table='[public].[floor]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='request_interaction' table='[public].[request_interaction]' type='table' />
+          <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='request' table='[public].[request]' type='table' />
+        </relation>
+        <cols>
+          <map key='[department_id (department)]' value='[department].[department_id]' />
+          <map key='[department_id]' value='[exhibition].[department_id]' />
+          <map key='[department_name]' value='[department].[department_name]' />
+          <map key='[event_at (request_interaction)]' value='[request_interaction].[event_at]' />
+          <map key='[event_at]' value='[rating_interaction].[event_at]' />
+          <map key='[exhibition_description]' value='[exhibition].[exhibition_description]' />
+          <map key='[exhibition_id (exhibition)]' value='[exhibition].[exhibition_id]' />
+          <map key='[exhibition_id (request_interaction)]' value='[request_interaction].[exhibition_id]' />
+          <map key='[exhibition_id]' value='[rating_interaction].[exhibition_id]' />
+          <map key='[exhibition_name]' value='[exhibition].[exhibition_name]' />
+          <map key='[exhibition_start_date]' value='[exhibition].[exhibition_start_date]' />
+          <map key='[floor_id (floor)]' value='[floor].[floor_id]' />
+          <map key='[floor_id]' value='[exhibition].[floor_id]' />
+          <map key='[floor_name]' value='[floor].[floor_name]' />
+          <map key='[public_id]' value='[exhibition].[public_id]' />
+          <map key='[rating_description]' value='[rating].[rating_description]' />
+          <map key='[rating_id (rating_interaction)]' value='[rating_interaction].[rating_id]' />
+          <map key='[rating_id]' value='[rating].[rating_id]' />
+          <map key='[rating_interaction_id]' value='[rating_interaction].[rating_interaction_id]' />
+          <map key='[rating_value]' value='[rating].[rating_value]' />
+          <map key='[request_description]' value='[request].[request_description]' />
+          <map key='[request_id (request_interaction)]' value='[request_interaction].[request_id]' />
+          <map key='[request_id]' value='[request].[request_id]' />
+          <map key='[request_interaction_id]' value='[request_interaction].[request_interaction_id]' />
+          <map key='[request_value]' value='[request].[request_value]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>rating_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[rating_id]</local-name>
+            <parent-name>[rating]</parent-name>
+            <remote-alias>rating_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating_value</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[rating_value]</local-name>
+            <parent-name>[rating]</parent-name>
+            <remote-alias>rating_value</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating_description</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[rating_description]</local-name>
+            <parent-name>[rating]</parent-name>
+            <remote-alias>rating_description</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>15</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating_interaction_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[rating_interaction_id]</local-name>
+            <parent-name>[rating_interaction]</parent-name>
+            <remote-alias>rating_interaction_id</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[exhibition_id]</local-name>
+            <parent-name>[rating_interaction]</parent-name>
+            <remote-alias>exhibition_id</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[rating_id (rating_interaction)]</local-name>
+            <parent-name>[rating_interaction]</parent-name>
+            <remote-alias>rating_id</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event_at</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[event_at]</local-name>
+            <parent-name>[rating_interaction]</parent-name>
+            <remote-alias>event_at</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[exhibition_id (exhibition)]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>exhibition_id</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[exhibition_name]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>exhibition_name</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>50</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_description</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[exhibition_description]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>exhibition_description</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_start_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[exhibition_start_date]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>exhibition_start_date</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>floor_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[floor_id]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>floor_id</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>department_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[department_id]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>department_id</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>public_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[public_id]</local-name>
+            <parent-name>[exhibition]</parent-name>
+            <remote-alias>public_id</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>10</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>department_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[department_id (department)]</local-name>
+            <parent-name>[department]</parent-name>
+            <remote-alias>department_id</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>department_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[department_name]</local-name>
+            <parent-name>[department]</parent-name>
+            <remote-alias>department_name</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>20</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>floor_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[floor_id (floor)]</local-name>
+            <parent-name>[floor]</parent-name>
+            <remote-alias>floor_id</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>floor_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[floor_name]</local-name>
+            <parent-name>[floor]</parent-name>
+            <remote-alias>floor_name</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>10</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>request_interaction_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[request_interaction_id]</local-name>
+            <parent-name>[request_interaction]</parent-name>
+            <remote-alias>request_interaction_id</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>exhibition_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[exhibition_id (request_interaction)]</local-name>
+            <parent-name>[request_interaction]</parent-name>
+            <remote-alias>exhibition_id</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>request_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[request_id (request_interaction)]</local-name>
+            <parent-name>[request_interaction]</parent-name>
+            <remote-alias>request_id</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event_at</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[event_at (request_interaction)]</local-name>
+            <parent-name>[request_interaction]</parent-name>
+            <remote-alias>event_at</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>request_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[request_id]</local-name>
+            <parent-name>[request]</parent-name>
+            <remote-alias>request_id</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>request_value</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[request_value]</local-name>
+            <parent-name>[request]</parent-name>
+            <remote-alias>request_value</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>request_description</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[request_description]</local-name>
+            <parent-name>[request]</parent-name>
+            <remote-alias>request_description</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>15</width>
+            <contains-null>false</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Actual Rating Score' datatype='integer' name='[Calculation_0013407156867090]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF NOT ISNULL([rating_interaction_id]) THEN [rating_value] END' />
+      </column>
+      <column caption='Hour' datatype='integer' name='[Calculation_0013957235408910]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at])' />
+      </column>
+      <column caption='Hour ' datatype='integer' name='[Calculation_0013957235892239]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at (request_interaction)])' />
+      </column>
+      <column caption='Request Type' datatype='string' name='[Calculation_0013957236101136]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [request_value]=0 THEN &quot;Assisstance&quot; ELSEIF [request_value]=1 THEN &quot;Emergency&quot; END' />
+      </column>
+      <column caption='Sentiment' datatype='string' name='[Calculation_0013957236404241]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [rating_value]&gt;=3 THEN &quot;Liked (3-4)&quot; ELSEIF [rating_value]&lt;=1 THEN &quot;Disliked (0-1)&quot; END' />
+      </column>
+      <column caption='Is Liked' datatype='integer' name='[Calculation_0013957236678674]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [rating_value]&gt;=3 THEN 1 ELSE 0 END' />
+      </column>
+      <column caption='Is Disliked' datatype='integer' name='[Calculation_0013957236801555]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='If [rating_value]&lt;=1 THEN 1 ELSE 0 END' />
+      </column>
+      <column caption='Liked %' datatype='real' name='[Calculation_0013957237260308]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Calculation_0013957250011160]/ [Calculation_0013957250011160] + [Calculation_0013957253525530]' />
+      </column>
+      <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+      </column>
+      <column caption='Ratings' datatype='integer' name='[Calculation_0013957242122263]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([rating_interaction_id])' />
+      </column>
+      <column caption='Liked Ratings' datatype='integer' name='[Calculation_0013957250011160]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD(IF [rating_value]&gt;=3 THEN [rating_interaction_id] END)' />
+      </column>
+      <column caption='Disliked Ratings' datatype='integer' name='[Calculation_0013957253525530]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD(IF [rating_value]&lt;=1 THEN [rating_interaction_id] END)' />
+      </column>
+      <column caption='Exhibition Liked %' datatype='real' name='[Calculation_0013957254426652]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{FIXED [exhibition_name] :&#10;    COUNTD(IF [rating_value] &gt;= 3 THEN [rating_interaction_id] END)&#10;    /&#10;    COUNTD(IF [rating_value] IN (0, 1, 3, 4) THEN [rating_interaction_id] END)&#10;}' />
+      </column>
+      <column caption='Department Liked %' datatype='real' name='[Calculation_0013957256183842]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{FIXED [department_name] :&#10;    COUNTD(IF [rating_value] &gt;= 3 THEN [rating_interaction_id] END)&#10;    /&#10;    COUNTD(IF [rating_value] IN (0, 1, 3, 4) THEN [rating_interaction_id] END)&#10;}' />
+      </column>
+      <column caption='Request First Date' datatype='datetime' name='[Calculation_0013957264281635]' role='measure' type='ordinal'>
+        <calculation class='tableau' formula='MIN([event_at (request_interaction)])' />
+      </column>
+      <column caption='Request Last Date' datatype='datetime' name='[Calculation_0013957264494628]' role='measure' type='ordinal'>
+        <calculation class='tableau' formula='MAX([event_at (request_interaction)])' />
+      </column>
+      <column datatype='string' name='[Event At (group)]' role='dimension' type='nominal'>
+        <calculation class='categorical-bin' column='[event_at]' new-bin='true' />
+      </column>
+      <column caption='department' datatype='table' name='[__tableau_internal_object_id__].[department_033A28EA7CA342C2A5D8AB6B08C23C66]' role='measure' type='quantitative' />
+      <column caption='exhibition' datatype='table' name='[__tableau_internal_object_id__].[exhibition_9A2428467D4A450CA2102FFCE25F8019]' role='measure' type='quantitative' />
+      <column caption='floor' datatype='table' name='[__tableau_internal_object_id__].[floor_59F79D70EFBD4ABABF546DAFF09ACF75]' role='measure' type='quantitative' />
+      <column caption='rating' datatype='table' name='[__tableau_internal_object_id__].[rating_89D69314F13440E7A25301D0A277746B]' role='measure' type='quantitative' />
+      <column caption='rating_interaction' datatype='table' name='[__tableau_internal_object_id__].[rating_interaction_159E84CF56F449CEBDE79A8D33418979]' role='measure' type='quantitative' />
+      <column caption='request' datatype='table' name='[__tableau_internal_object_id__].[request_52B5388E8FE94B7EA477247D74E527CF]' role='measure' type='quantitative' />
+      <column caption='request_interaction' datatype='table' name='[__tableau_internal_object_id__].[request_interaction_B9A28330EE1F412A85A66A5A1C9E7992]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Department Id (Department)' datatype='integer' name='[department_id (department)]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Department Id' datatype='integer' name='[department_id]' role='dimension' type='ordinal' />
+      <column caption='Department Name' datatype='string' name='[department_name]' role='dimension' type='nominal' />
+      <column caption='Event At (Request Interaction)' datatype='datetime' name='[event_at (request_interaction)]' role='dimension' type='ordinal' />
+      <column caption='Event At' datatype='datetime' name='[event_at]' role='dimension' type='ordinal' />
+      <column caption='Exhibition Description' datatype='string' name='[exhibition_description]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Exhibition Id (Exhibition)' datatype='integer' name='[exhibition_id (exhibition)]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Exhibition Id (Request Interaction)' datatype='integer' name='[exhibition_id (request_interaction)]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Exhibition Id' datatype='integer' name='[exhibition_id]' role='dimension' type='ordinal' />
+      <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+      <column caption='Exhibition Start Date' datatype='date' name='[exhibition_start_date]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Floor Id (Floor)' datatype='integer' name='[floor_id (floor)]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Floor Id' datatype='integer' name='[floor_id]' role='dimension' type='ordinal' />
+      <column caption='Floor Name' datatype='string' name='[floor_name]' role='dimension' type='nominal' />
+      <column caption='Public Id' datatype='string' name='[public_id]' role='dimension' type='nominal' />
+      <column caption='Rating Description' datatype='string' name='[rating_description]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Rating Id (Rating Interaction)' datatype='integer' name='[rating_id (rating_interaction)]' role='dimension' type='ordinal' />
+      <column caption='Rating Id' datatype='integer' name='[rating_id]' role='dimension' type='ordinal' />
+      <column caption='Rating Interaction Id' datatype='integer' name='[rating_interaction_id]' role='dimension' type='ordinal' />
+      <column caption='Rating Value' datatype='integer' name='[rating_value]' role='measure' type='quantitative' />
+      <column caption='Request Description' datatype='string' name='[request_description]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Request Id (Request Interaction)' datatype='integer' name='[request_id (request_interaction)]' role='dimension' type='ordinal' />
+      <column caption='Request Id' datatype='integer' name='[request_id]' role='dimension' type='ordinal' />
+      <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+      <column caption='Request Value' datatype='integer' name='[request_value]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_0013957236404241]' derivation='None' name='[none:Calculation_0013957236404241:nk]' pivot='key' type='nominal' />
+      <column-instance column='[department_name]' derivation='None' name='[none:department_name:nk]' pivot='key' type='nominal' />
+      <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='100' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:department_name:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Ecology&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Zoology&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Paleontology&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Geology&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Entomology&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:exhibition_name:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Adaptation&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;The Crenshaw Collection&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Our Polluted World&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Measureless to Man&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Thunder Lizards&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Cetacean Sensations&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_0013957236404241:nk]' palette='traffic_light_10_0' type='palette'>
+            <map to='#309143'>
+              <bucket>&quot;Liked (3-4)&quot;</bucket>
+            </map>
+            <map to='#b60a1c'>
+              <bucket>&quot;Disliked (0-1)&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;USA&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='department' id='department_033A28EA7CA342C2A5D8AB6B08C23C66'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='department' table='[public].[department]' type='table' />
+            </properties>
+          </object>
+          <object caption='exhibition' id='exhibition_9A2428467D4A450CA2102FFCE25F8019'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='exhibition' table='[public].[exhibition]' type='table' />
+            </properties>
+          </object>
+          <object caption='floor' id='floor_59F79D70EFBD4ABABF546DAFF09ACF75'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='floor' table='[public].[floor]' type='table' />
+            </properties>
+          </object>
+          <object caption='rating' id='rating_89D69314F13440E7A25301D0A277746B'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='rating' table='[public].[rating]' type='table' />
+            </properties>
+          </object>
+          <object caption='rating_interaction' id='rating_interaction_159E84CF56F449CEBDE79A8D33418979'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='rating_interaction' table='[public].[rating_interaction]' type='table' />
+            </properties>
+          </object>
+          <object caption='request' id='request_52B5388E8FE94B7EA477247D74E527CF'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='request' table='[public].[request]' type='table' />
+            </properties>
+          </object>
+          <object caption='request_interaction' id='request_interaction_B9A28330EE1F412A85A66A5A1C9E7992'>
+            <properties context=''>
+              <relation connection='postgres.1r2p9m219gyagf12w59mw1stf8ot' name='request_interaction' table='[public].[request_interaction]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[department_id]' />
+              <expression op='[department_id (department)]' />
+            </expression>
+            <first-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='exhibition_9A2428467D4A450CA2102FFCE25F8019' />
+            <second-end-point is-db-set-unique-key='true' object-id='department_033A28EA7CA342C2A5D8AB6B08C23C66' unique-key='true' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[exhibition_id]' />
+              <expression op='[exhibition_id (exhibition)]' />
+            </expression>
+            <first-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='rating_interaction_159E84CF56F449CEBDE79A8D33418979' />
+            <second-end-point is-db-set-unique-key='true' object-id='exhibition_9A2428467D4A450CA2102FFCE25F8019' unique-key='true' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[floor_id]' />
+              <expression op='[floor_id (floor)]' />
+            </expression>
+            <first-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='exhibition_9A2428467D4A450CA2102FFCE25F8019' />
+            <second-end-point is-db-set-unique-key='true' object-id='floor_59F79D70EFBD4ABABF546DAFF09ACF75' unique-key='true' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[rating_id]' />
+              <expression op='[rating_id (rating_interaction)]' />
+            </expression>
+            <first-end-point is-db-set-unique-key='true' object-id='rating_89D69314F13440E7A25301D0A277746B' unique-key='true' />
+            <second-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='rating_interaction_159E84CF56F449CEBDE79A8D33418979' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[request_id (request_interaction)]' />
+              <expression op='[request_id]' />
+            </expression>
+            <first-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='request_interaction_B9A28330EE1F412A85A66A5A1C9E7992' />
+            <second-end-point is-db-set-unique-key='true' object-id='request_52B5388E8FE94B7EA477247D74E527CF' unique-key='true' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[exhibition_id (exhibition)]' />
+              <expression op='[exhibition_id (request_interaction)]' />
+            </expression>
+            <first-end-point is-db-set-unique-key='true' object-id='exhibition_9A2428467D4A450CA2102FFCE25F8019' unique-key='true' />
+            <second-end-point guaranteed-value='true' is-db-set-guaranteed-value='true' object-id='request_interaction_B9A28330EE1F412A85A66A5A1C9E7992' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Assistance Requests by Exhibition'>
+      <repository-location id='AssistanceRequestsbyExhibition' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Assistance Requests by Exhibition</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Request Type' datatype='string' name='[Calculation_0013957236101136]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [request_value]=0 THEN &quot;Assisstance&quot; ELSEIF [request_value]=1 THEN &quot;Emergency&quot; END' />
+            </column>
+            <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+            </column>
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957236101136]' derivation='None' name='[none:Calculation_0013957236101136:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Request Value' datatype='integer' name='[request_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957241925654]' derivation='User' name='[usr:Calculation_0013957241925654:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0013957236101136:nk]' member='&quot;Assisstance&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</cols>
+      </table>
+      <simple-id uuid='{D06D76BC-7445-4BBC-9065-0FA830E2C6CB}' />
+    </worksheet>
+    <worksheet name='Assistance by Hour'>
+      <repository-location id='AssistancebyHour' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Assistance by Hour</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Hour ' datatype='integer' name='[Calculation_0013957235892239]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at (request_interaction)])' />
+            </column>
+            <column caption='Request Type' datatype='string' name='[Calculation_0013957236101136]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [request_value]=0 THEN &quot;Assisstance&quot; ELSEIF [request_value]=1 THEN &quot;Emergency&quot; END' />
+            </column>
+            <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+            </column>
+            <column caption='Event At (Request Interaction)' datatype='datetime' name='[event_at (request_interaction)]' role='dimension' type='ordinal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957235892239]' derivation='None' name='[none:Calculation_0013957235892239:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0013957236101136]' derivation='None' name='[none:Calculation_0013957236101136:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Request Value' datatype='integer' name='[request_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957241925654]' derivation='User' name='[usr:Calculation_0013957241925654:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0013957236101136:nk]' member='&quot;Assisstance&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]' field-type='quantitative' max='24' min='0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]</cols>
+      </table>
+      <simple-id uuid='{A3804687-D2EC-430B-AED9-533D0C64F792}' />
+    </worksheet>
+    <worksheet name='Average Rating by Exhibition'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Average Rating by Exhibition</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='http://localhost:9100/t/sigmalabs/workbooks/c27-hector-museum-dashboard/AverageRatingbyExhibition?rev=' id='AverageRatingbyExhibition' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Actual Rating Score' datatype='integer' name='[Calculation_0013407156867090]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF NOT ISNULL([rating_interaction_id]) THEN [rating_value] END' />
+            </column>
+            <column-instance column='[Calculation_0013407156867090]' derivation='Avg' name='[avg:Calculation_0013407156867090:qk]' pivot='key' type='quantitative' />
+            <column caption='Department Name' datatype='string' name='[department_name]' role='dimension' type='nominal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[department_name]' derivation='None' name='[none:department_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Rating Interaction Id' datatype='integer' name='[rating_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Rating Value' datatype='integer' name='[rating_value]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[avg:Calculation_0013407156867090:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[avg:Calculation_0013407156867090:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</cols>
+      </table>
+      <simple-id uuid='{EF750B59-124A-495A-81D1-988876F4C285}' />
+    </worksheet>
+    <worksheet name='Date Range'>
+      <repository-location id='DateRange' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Date Range</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Request First Date' datatype='datetime' name='[Calculation_0013957264281635]' role='measure' type='ordinal'>
+              <calculation class='tableau' formula='MIN([event_at (request_interaction)])' />
+            </column>
+            <column caption='Request Last Date' datatype='datetime' name='[Calculation_0013957264494628]' role='measure' type='ordinal'>
+              <calculation class='tableau' formula='MAX([event_at (request_interaction)])' />
+            </column>
+            <column caption='Event At (Request Interaction)' datatype='datetime' name='[event_at (request_interaction)]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0013957264281635]' derivation='User' name='[usr:Calculation_0013957264281635:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0013957264494628]' derivation='User' name='[usr:Calculation_0013957264494628:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264281635:qk]' />
+              <text column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264494628:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontalignment='1'>Interactions from </run>
+                <run fontalignment='1'><![CDATA[<[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264281635:qk]>]]></run>
+                <run fontalignment='1'> to </run>
+                <run fontalignment='1'><![CDATA[<[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264494628:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C5BC7009-0355-42C4-8A8F-243D4BB88930}' />
+    </worksheet>
+    <worksheet name='Department Sentiment'>
+      <repository-location id='DepartmentSentiment' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Sentiment' datatype='string' name='[Calculation_0013957236404241]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [rating_value]&gt;=3 THEN &quot;Liked (3-4)&quot; ELSEIF [rating_value]&lt;=1 THEN &quot;Disliked (0-1)&quot; END' />
+            </column>
+            <column caption='Ratings' datatype='integer' name='[Calculation_0013957242122263]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([rating_interaction_id])' />
+            </column>
+            <column caption='Department Liked %' datatype='real' name='[Calculation_0013957256183842]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{FIXED [department_name] :&#10;    COUNTD(IF [rating_value] &gt;= 3 THEN [rating_interaction_id] END)&#10;    /&#10;    COUNTD(IF [rating_value] IN (0, 1, 3, 4) THEN [rating_interaction_id] END)&#10;}' />
+            </column>
+            <column caption='Department Name' datatype='string' name='[department_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957236404241]' derivation='None' name='[none:Calculation_0013957236404241:nk]' pivot='key' type='nominal' />
+            <column-instance column='[department_name]' derivation='None' name='[none:department_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0013957242122263]' derivation='User' name='[pcto:usr:Calculation_0013957242122263:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[Calculation_0013957236404241]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+            <column caption='Rating Interaction Id' datatype='integer' name='[rating_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Rating Value' datatype='integer' name='[rating_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957256183842]' derivation='Sum' name='[sum:Calculation_0013957256183842:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_0013957236404241:nk]' member='&quot;Disliked (0-1)&quot;' />
+              <groupfilter function='member' level='[none:Calculation_0013957236404241:nk]' member='&quot;Liked (3-4)&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]'>
+            <groupfilter function='level-members' level='[none:department_name:nk]' />
+          </filter>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[sum:Calculation_0013957256183842:qk]' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]</column>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[pcto:usr:Calculation_0013957242122263:qk:2]</cols>
+      </table>
+      <simple-id uuid='{71F86509-09F5-40EC-86B6-8953A79780AA}' />
+    </worksheet>
+    <worksheet name='Emergency Requests by Exhibition'>
+      <repository-location id='EmergencyRequestsbyExhibition' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Emergency Requests by Exhibition</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Request Type' datatype='string' name='[Calculation_0013957236101136]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [request_value]=0 THEN &quot;Assisstance&quot; ELSEIF [request_value]=1 THEN &quot;Emergency&quot; END' />
+            </column>
+            <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+            </column>
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957236101136]' derivation='None' name='[none:Calculation_0013957236101136:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Request Value' datatype='integer' name='[request_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957241925654]' derivation='User' name='[usr:Calculation_0013957241925654:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0013957236101136:nk]' member='&quot;Emergency&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</cols>
+      </table>
+      <simple-id uuid='{542F0A59-D2FA-41FC-85EC-F5D8305E8B53}' />
+    </worksheet>
+    <worksheet name='Emergency by Hour'>
+      <repository-location id='EmergencybyHour' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Emergency by Hour</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Hour ' datatype='integer' name='[Calculation_0013957235892239]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at (request_interaction)])' />
+            </column>
+            <column caption='Request Type' datatype='string' name='[Calculation_0013957236101136]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [request_value]=0 THEN &quot;Assisstance&quot; ELSEIF [request_value]=1 THEN &quot;Emergency&quot; END' />
+            </column>
+            <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+            </column>
+            <column caption='Event At (Request Interaction)' datatype='datetime' name='[event_at (request_interaction)]' role='dimension' type='ordinal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957235892239]' derivation='None' name='[none:Calculation_0013957235892239:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0013957236101136]' derivation='None' name='[none:Calculation_0013957236101136:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Request Value' datatype='integer' name='[request_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957241925654]' derivation='User' name='[usr:Calculation_0013957241925654:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]' included-values='in-range-or-null'>
+            <min>9</min>
+            <max>17</max>
+          </filter>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0013957236101136:nk]' member='&quot;Emergency&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</column>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]</column>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]' field-type='quantitative' max='24' min='0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]</cols>
+      </table>
+      <simple-id uuid='{5AA185BC-09AB-4991-8634-715B604035C5}' />
+    </worksheet>
+    <worksheet name='Exhibition Rating'>
+      <repository-location id='ExhibitionRating' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Ratings' datatype='integer' name='[Calculation_0013957242122263]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([rating_interaction_id])' />
+            </column>
+            <column caption='Liked Ratings' datatype='integer' name='[Calculation_0013957250011160]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD(IF [rating_value]&gt;=3 THEN [rating_interaction_id] END)' />
+            </column>
+            <column caption='Department Name' datatype='string' name='[department_name]' role='dimension' type='nominal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[department_name]' derivation='None' name='[none:department_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[rating_value]' derivation='None' name='[none:rating_value:ok]' pivot='key' type='ordinal' />
+            <column caption='Rating Interaction Id' datatype='integer' name='[rating_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Rating Value' datatype='integer' name='[rating_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957242122263]' derivation='User' name='[usr:Calculation_0013957242122263:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0013957250011160]' derivation='User' name='[usr:Calculation_0013957250011160:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]'>
+            <groupfilter function='level-members' level='[none:exhibition_name:nk]' />
+          </filter>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957250011160:qk]' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957242122263:qk]</rows>
+        <cols>([federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk] / [federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:rating_value:ok])</cols>
+      </table>
+      <simple-id uuid='{A1071E8A-7B9E-4A26-97CF-679C654653AD}' />
+    </worksheet>
+    <worksheet name='Exhibition Sentiment'>
+      <repository-location id='ExhibitionSentiment' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Sentiment' datatype='string' name='[Calculation_0013957236404241]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [rating_value]&gt;=3 THEN &quot;Liked (3-4)&quot; ELSEIF [rating_value]&lt;=1 THEN &quot;Disliked (0-1)&quot; END' />
+            </column>
+            <column caption='Ratings' datatype='integer' name='[Calculation_0013957242122263]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([rating_interaction_id])' />
+            </column>
+            <column caption='Exhibition Liked %' datatype='real' name='[Calculation_0013957254426652]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{FIXED [exhibition_name] :&#10;    COUNTD(IF [rating_value] &gt;= 3 THEN [rating_interaction_id] END)&#10;    /&#10;    COUNTD(IF [rating_value] IN (0, 1, 3, 4) THEN [rating_interaction_id] END)&#10;}' />
+            </column>
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957236404241]' derivation='None' name='[none:Calculation_0013957236404241:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0013957242122263]' derivation='User' name='[pcto:usr:Calculation_0013957242122263:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[Calculation_0013957236404241]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+            <column caption='Rating Interaction Id' datatype='integer' name='[rating_interaction_id]' role='dimension' type='ordinal' />
+            <column caption='Rating Value' datatype='integer' name='[rating_value]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0013957254426652]' derivation='Sum' name='[sum:Calculation_0013957254426652:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_0013957236404241:nk]' member='&quot;Disliked (0-1)&quot;' />
+              <groupfilter function='member' level='[none:Calculation_0013957236404241:nk]' member='&quot;Liked (3-4)&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]'>
+            <groupfilter function='level-members' level='[none:exhibition_name:nk]' />
+          </filter>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[sum:Calculation_0013957254426652:qk]' />
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]</column>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[pcto:usr:Calculation_0013957242122263:qk:2]</cols>
+      </table>
+      <simple-id uuid='{CEAFBF12-C8C2-4297-9E52-C495728A433A}' />
+    </worksheet>
+    <worksheet name='Ratings by Exhibition'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>Ratings by Exhibition</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='http://localhost:9100/t/sigmalabs/workbooks/c27-hector-museum-dashboard/RatingsbyExhibition?rev=' id='RatingsbyExhibition' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column-instance column='[__tableau_internal_object_id__].[rating_interaction_159E84CF56F449CEBDE79A8D33418979]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:rating_interaction_159E84CF56F449CEBDE79A8D33418979:qk]' pivot='key' type='quantitative' />
+            <column caption='rating_interaction' datatype='table' name='[__tableau_internal_object_id__].[rating_interaction_159E84CF56F449CEBDE79A8D33418979]' role='measure' type='quantitative' />
+            <column caption='Department Name' datatype='string' name='[department_name]' role='dimension' type='nominal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[department_name]' derivation='None' name='[none:department_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' direction='DESC' using='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[__tableau_internal_object_id__].[cnt:rating_interaction_159E84CF56F449CEBDE79A8D33418979:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[__tableau_internal_object_id__].[cnt:rating_interaction_159E84CF56F449CEBDE79A8D33418979:qk]' scope='rows' value='Rating Count' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[__tableau_internal_object_id__].[cnt:rating_interaction_159E84CF56F449CEBDE79A8D33418979:qk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</cols>
+      </table>
+      <simple-id uuid='{68B3E32E-D2A6-4BE6-AA57-85DF85735A59}' />
+    </worksheet>
+    <worksheet name='Requests per hour Heatmap'>
+      <repository-location id='RequestsperhourHeatmap' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='10'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+            <column caption='Hour ' datatype='integer' name='[Calculation_0013957235892239]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at (request_interaction)])' />
+            </column>
+            <column caption='Requests' datatype='integer' name='[Calculation_0013957241925654]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([request_interaction_id])' />
+            </column>
+            <column caption='Event At (Request Interaction)' datatype='datetime' name='[event_at (request_interaction)]' role='dimension' type='ordinal' />
+            <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0013957235892239]' derivation='None' name='[none:Calculation_0013957235892239:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+            <column caption='Request Interaction Id' datatype='integer' name='[request_interaction_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0013957241925654]' derivation='User' name='[usr:Calculation_0013957241925654:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]'>
+            <groupfilter function='level-members' level='[none:Calculation_0013957235892239:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' value='219' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</rows>
+        <cols>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]</cols>
+      </table>
+      <simple-id uuid='{5AA79608-6045-47CE-A230-2888CB1AA474}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Insights for Angela'>
+      <repository-location id='InsightsforAngela' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <datasources>
+        <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+        <column caption='Exhibition Name' datatype='string' name='[exhibition_name]' role='dimension' type='nominal' />
+        <column-instance column='[exhibition_name]' derivation='None' name='[none:exhibition_name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='26' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='24' type-v2='layout-basic' w='98400' x='800' y='1000'>
+              <zone h='39500' id='5' param='horz' type-v2='layout-flow' w='82399' x='800' y='59500'>
+                <zone h='39500' id='9' name='Exhibition Rating' w='82399' x='800' y='59500'>
+                  <layout-cache cell-count-w='30' minheight='217' non-cell-size-w='68' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='12250' id='10' mode='checklist' name='Exhibition Rating' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='filter' values='database' w='16001' x='83199' y='86750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='7000' id='11' name='Exhibition Rating' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='highlighter' w='16001' x='83199' y='79750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34000' id='14' param='vert' type-v2='layout-flow' w='49200' x='800' y='25500'>
+                <zone h='34000' id='17' name='Average Rating by Exhibition' w='49200' x='800' y='25500'>
+                  <layout-cache minheight='194' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='24500' id='15' name='Ratings by Exhibition' w='49200' x='800' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10250' id='16' name='Ratings by Exhibition' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type-v2='color' w='16001' x='83199' y='59500'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='30250' id='18' param='vert' type-v2='layout-flow' w='49200' x='50000' y='1000'>
+                <zone h='29875' id='20' name='Exhibition Sentiment' w='49200' x='50000' y='1000'>
+                  <layout-cache fixed-size-h='231' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='10000' id='22' name='Exhibition Sentiment' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' type-v2='color' w='16001' x='83199' y='69750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='28250' id='23' name='Department Sentiment' w='49200' x='50000' y='31250'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='30' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='29' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='188' h='24500' id='15' is-fixed='true' name='Ratings by Exhibition' w='49200' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10250' id='16' name='Ratings by Exhibition' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type-v2='color' w='16001' x='83199' y='59500'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='231' h='29875' id='20' is-fixed='true' name='Exhibition Sentiment' w='49200' x='50000' y='1000'>
+                  <layout-cache fixed-size-h='231' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10000' id='22' name='Exhibition Sentiment' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' type-v2='color' w='16001' x='83199' y='69750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='264' h='34000' id='17' is-fixed='true' name='Average Rating by Exhibition' w='49200' x='800' y='25500'>
+                  <layout-cache minheight='194' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='218' h='28250' id='23' is-fixed='true' name='Department Sentiment' w='49200' x='50000' y='31250'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12250' id='10' mode='checkdropdown' name='Exhibition Rating' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='filter' values='database' w='16001' x='83199' y='86750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7000' id='11' name='Exhibition Rating' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='highlighter' w='16001' x='83199' y='79750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39500' id='9' is-fixed='true' name='Exhibition Rating' w='82399' x='800' y='59500'>
+                  <layout-cache cell-count-w='30' minheight='217' non-cell-size-w='68' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{05C2F14C-75DE-406D-868A-C21AE683BBAE}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Insights for Rita'>
+      <repository-location id='InsightsforRita' path='/t/sigmalabs/workbooks/c27-hector-museum-dashboard' revision='' site='sigmalabs' />
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <datasources>
+        <datasource caption='Exhibition Ratings' name='federated.0wwur2e0ojnsgx10thnrw1ixk2uq' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0wwur2e0ojnsgx10thnrw1ixk2uq'>
+        <column caption='Hour ' datatype='integer' name='[Calculation_0013957235892239]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [event_at (request_interaction)])' />
+        </column>
+        <column-instance column='[Calculation_0013957235892239]' derivation='None' name='[none:Calculation_0013957235892239:ok]' pivot='key' type='ordinal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='39250' id='7' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='39250' id='3' param='horz' type-v2='layout-flow' w='82400' x='800' y='1000'>
+              <zone h='39250' id='5' name='Assistance by Hour' w='41550' x='800' y='1000'>
+                <layout-cache minwidth='153' type-h='fixed' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='39250' id='9' name='Emergency by Hour' w='40850' x='42350' y='1000'>
+                <layout-cache minwidth='146' type-h='fixed' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='39250' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='16000' x='83200' y='1000'>
+              <zone h='15375' id='8' name='Assistance by Hour' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='color' w='16000' x='83200' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15375' id='16' mode='checklist' name='Requests per hour Heatmap' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]' type-v2='filter' values='database' w='16000' x='83200' y='16375'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8500' id='17' name='Requests per hour Heatmap' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' type-v2='color' w='16000' x='83200' y='31750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='33875' id='10' param='vert' type-v2='layout-flow' w='98400' x='800' y='65125'>
+            <zone h='33000' id='13' param='horz' type-v2='layout-flow' w='98400' x='800' y='65125'>
+              <zone h='33000' id='14' param='vert' type-v2='layout-flow' w='98400' x='800' y='65125'>
+                <zone fixed-size='194' h='25250' id='15' is-fixed='true' name='Requests per hour Heatmap' w='98400' x='800' y='65125'>
+                  <layout-cache fixed-size-w='779' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='7750' id='19' name='Date Range' w='98400' x='800' y='90375'>
+                  <layout-cache fixed-size-h='54' fixed-size-w='380' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='24875' id='20' name='Assistance Requests by Exhibition' w='53500' x='800' y='40250'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='24875' id='21' name='Emergency Requests by Exhibition' w='44900' x='54300' y='40250'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1450' minheight='1450' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='24' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='280' h='39250' id='5' is-fixed='true' name='Assistance by Hour' w='41550' x='800' y='1000'>
+                  <layout-cache minwidth='153' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15375' id='8' name='Assistance by Hour' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type-v2='color' w='16000' x='83200' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39250' id='9' is-fixed='true' name='Emergency by Hour' w='40850' x='42350' y='1000'>
+                  <layout-cache minwidth='146' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='191' h='24875' id='20' is-fixed='true' name='Assistance Requests by Exhibition' w='53500' x='800' y='40250'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='191' h='24875' id='21' is-fixed='true' name='Emergency Requests by Exhibition' w='44900' x='54300' y='40250'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15375' id='16' mode='checkdropdown' name='Requests per hour Heatmap' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]' type-v2='filter' values='database' w='16000' x='83200' y='16375'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='194' h='25250' id='15' is-fixed='true' name='Requests per hour Heatmap' w='98400' x='800' y='65125'>
+                  <layout-cache fixed-size-w='779' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8500' id='17' name='Requests per hour Heatmap' pane-specification-id='0' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' type-v2='color' w='16000' x='83200' y='31750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='54' h='7750' id='19' is-fixed='true' name='Date Range' w='98400' x='800' y='90375'>
+                  <layout-cache fixed-size-h='54' fixed-size-w='380' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{7B5A1141-79D5-4EDD-A26A-932FE9AF4960}' />
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class='worksheet' name='Ratings by Exhibition'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_id:ok]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{38200EA9-3902-488C-B571-19C05EBCF9B2}' />
+    </window>
+    <window class='worksheet' name='Assistance Requests by Exhibition'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160' />
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_id:ok]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B3161D1F-1926-4ADB-8120-0E03A34729DE}' />
+    </window>
+    <window class='worksheet' name='Emergency Requests by Exhibition'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160' />
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_id:ok]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{56DCB529-5396-41EC-A1E0-5DD03314CB1E}' />
+    </window>
+    <window class='worksheet' name='Average Rating by Exhibition'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[Event At (group)]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:rating_description:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[yr:event_at:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C8C3C3C5-47C7-46D6-8FD6-E63C1C8FF9CB}' />
+    </window>
+    <window class='worksheet' name='Exhibition Rating'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='checklist' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='filter' values='database' />
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='highlighter' />
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{42E7B9DC-2FE4-491F-8526-54F5F785A5ED}' />
+    </window>
+    <window class='worksheet' name='Exhibition Sentiment'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' type='color' />
+            <card mode='checklist' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='filter' values='database' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5341A1ED-25B1-4543-AF4A-0A7ED6689906}' />
+    </window>
+    <window class='worksheet' name='Department Sentiment'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]' type='color' />
+            <card mode='checklist' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]' type='filter' values='database' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8BCE351F-98FE-4211-A496-8A9C490EB8AE}' />
+    </window>
+    <window class='worksheet' name='Assistance by Hour'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name (exhibition1):nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:request_interaction_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1DC7BFA6-8066-421E-9899-2C027D0C3ADD}' />
+    </window>
+    <window class='worksheet' name='Emergency by Hour'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='color' />
+            <card mode='checklist' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:qk]' type='filter' values='database' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236101136:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name (exhibition1):nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:request_interaction_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1FA6F046-8FB0-40A8-B9C2-EFF5A0C0E714}' />
+    </window>
+    <window class='worksheet' name='Requests per hour Heatmap'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957241925654:qk]' type='color' />
+            <card mode='checklist' param='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957235892239:ok]' type='filter' values='database' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{78EF9897-ED4C-411B-B805-06ADC4FAC749}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Insights for Rita'>
+      <viewpoints>
+        <viewpoint name='Assistance Requests by Exhibition'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Assistance by Hour'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Date Range' />
+        <viewpoint name='Emergency Requests by Exhibition'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Emergency by Hour'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Requests per hour Heatmap' />
+      </viewpoints>
+      <active id='-1' />
+      <device-preview visible='true' />
+      <simple-id uuid='{3C5DE284-1E51-4E7F-B217-A1EF99C6B8CC}' />
+    </window>
+    <window class='dashboard' name='Insights for Angela'>
+      <viewpoints>
+        <viewpoint name='Average Rating by Exhibition'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Department Sentiment' />
+        <viewpoint name='Exhibition Rating'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:exhibition_name:nk]' type='highlight'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Exhibition Sentiment'>
+          <highlight field='[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:Calculation_0013957236404241:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Ratings by Exhibition'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[none:department_name:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{612A8CED-8E3C-4055-B559-2430D09B9397}' />
+    </window>
+    <window class='worksheet' name='Date Range'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='31'>
+            <card type='columns' />
+          </strip>
+          <strip size='31'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264281635:ok]</field>
+            <field>[federated.0wwur2e0ojnsgx10thnrw1ixk2uq].[usr:Calculation_0013957264494628:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F33A3840-5B21-412E-9711-EF5D3C4B5009}' />
+    </window>
+  </windows>
+</workbook>
